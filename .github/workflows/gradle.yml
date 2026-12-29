@@ -51,7 +51,7 @@ jobs:
 
 
     - name: Build with Gradle
-      run: gradle bootJar
+      run: gradle build
 
     - name: Build & push Docker image
       uses: mr-smithers-excellent/docker-build-push@v7
