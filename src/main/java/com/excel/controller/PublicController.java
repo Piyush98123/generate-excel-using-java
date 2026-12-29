@@ -21,4 +21,9 @@ public class PublicController {
     public ResponseEntity<List<Country>> getAllCountryData(){
         return ResponseEntity.ok(excelService.getAllCountryData());
     }
+
+    @GetMapping("/health")
+    public ResponseEntity<String> healthCheck(){
+        return ResponseEntity.ok("service is up and running");
+    }
 }
