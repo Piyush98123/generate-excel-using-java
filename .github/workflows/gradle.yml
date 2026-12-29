@@ -50,6 +50,9 @@ jobs:
         gradle-version: '8.9'
 
 
+    - name: Grant execute permission for Gradle Wrapper
+      run: chmod +x gradlew
+
     - name: Build with Gradle
       run: ./gradlew clean build
 
