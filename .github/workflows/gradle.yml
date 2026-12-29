@@ -58,8 +58,9 @@ jobs:
 
     - name: Verify generated JAR
       run: |
-          ls -lh build/libs/
-          test -f build/libs/app.jar
+        ls -lh build/libs/
+        test -f build/libs/spring-boot-excel-auth-image.jar
+        echo "JAR file verified successfully"
 
 
     - name: Build & push Docker image
