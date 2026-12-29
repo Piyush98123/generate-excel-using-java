@@ -51,7 +51,13 @@ jobs:
 
 
     - name: Build with Gradle
-      run: gradle build
+      run: ./gradlew clean build
+
+    - name: Verify generated JAR
+      run: |
+          ls -lh build/libs/
+          test -f build/libs/app.jar
+
 
     - name: Build & push Docker image
       uses: mr-smithers-excellent/docker-build-push@v7

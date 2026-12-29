@@ -12,7 +12,7 @@ tasks.named('jar') {
 }
 
 tasks.named('bootJar') {
-	archiveFileName = 'spring-boot-excel-auth-image'   // <-- final name
+	archiveFileName = 'spring-boot-excel-auth-image.jar'   // <-- final name
 }
 
 java {
