@@ -7,6 +7,10 @@ plugins {
 group = 'com.excel'
 version = '0.0.1-SNAPSHOT'
 
+tasks.named('jar') {
+	enabled = false
+}
+
 tasks.named('bootJar') {
 	archiveFileName = 'spring-boot-excel-auth-image'   // <-- final name
 }
